@@ -21,3 +21,4 @@
 | [The OSINT Vault](https://theosintvault.io/) | Strumenti OSINT organizzati con accuratezza, chiarezza e intenzione. Uno spazio di lavoro pulito per un vero lavoro investigativo. |
 | [Bellingcat Toolkit](https://bellingcat.gitbook.io/toolkit) | Kit di strumenti di indagine open source online. |
 | [OSINT Combine](https://www.osintcombine.com/tools) | Strumenti OSINT gratuiti. |
+| [UserSearch](https://usersearch.com/) | Ricerca di nomi utente, indirizzi email e numeri di telefono, con fonti di dati premium integrate in un'unica piattaforma. Alcune ricerche di nomi utente non richiedono un account; l'accesso completo richiede un account e i dati premium sono a pagamento. I risultati vanno verificati con le fonti originali. |
